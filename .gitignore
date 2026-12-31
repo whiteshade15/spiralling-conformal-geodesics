@@ -1,0 +1,5 @@
+__pycache__/
+.lake/
+scripts/coef.h
+scripts/dop.h
+scripts/spiral

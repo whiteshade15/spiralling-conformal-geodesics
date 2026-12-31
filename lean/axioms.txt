@@ -1,0 +1,2 @@
+'Spiral.timelike_no_spiral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spiral.velocity_acceleration_converge' depends on axioms: [propext, Classical.choice, Quot.sound]
