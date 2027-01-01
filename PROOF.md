@@ -46,7 +46,7 @@ Write the *last* u in each line as dx/ds, and multiply by ds:
 
     D u = - e mu(., dx),     D mu = e u ^ L^(dx).                      (3)
 
-For a given curve x(.), this is a linear system for the pair (u,mu), whose coefficients (g, the Christoffel symbols and L, with one factor dx) are bounded near p by a constant times |dx|. [R: (u,mu) are the two non-zero components of the 3-tractor X^U^A, which is parallel along conformal geodesics, and (3) is the tractor connection on them.]
+For a given curve x(.), this is a linear system for the pair (u,mu), whose coefficients (g, the Christoffel symbols and L, with one factor dx) are bounded near p by a constant times |dx|. [R: (u,mu) are the two non-zero components of the 3-tractor X^U^A, which is parallel along conformal geodesics, and (3) is the tractor connection on them. Tractors along timelike conformal geodesics were already used by Lübbe and Tod, arXiv:0710.5552, for a different purpose: extending a space-time beyond the end of an incomplete curve.]
 
 *Finite length implies extension.* If the curve converges to p with finite coordinate length, the linear system (3), parametrised by coordinate length l in [0,l*), has bounded coefficients (for this g of class C^2 is enough). By Gronwall (u,mu) is bounded, hence Lipschitz in l, hence convergent: u -> u*, mu -> mu*. By continuity u*.u* = e, so u* is not 0, and a = - e mu(.,u) converges too. As u -> u* is not 0 and the length is finite, s stays finite; by Picard's theorem (g is C^{2,1}) the solution extends through p. This proves A'. []
 

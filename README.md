@@ -20,7 +20,7 @@ The idea behind B–D: a spiral is a shrinking, slowly drifting circle, and the 
 - Computer-assisted step: the averaged drift is an exact symbolic computation on 150 cases (`scripts/averaged_drift.py`).
 - One textbook statement (Hawking-Ellis, Prop. 6.4.7) is quoted without access to the book.
 - That real-analytic spirals exist was already announced, without details, in Kamiński's paper (private communication of Tod and Dunajski).
-- Prior work was searched on arXiv, OpenAlex, GitHub and the web on 31 December 2026; nothing covering these results was found, which does not prove novelty.
+- Prior work was searched again on 1 January 2027; nothing covering these results was found, which does not prove novelty. The full text of Friedrich and Schmidt (1987) was not read. Places searched, places not searched and closest texts: [PRIOR-WORK.md](PRIOR-WORK.md).
 
 Not covered: dimension ≥ 4 for Riemannian or spacelike curves; spacelike curves in Lorentzian dimension 3; degenerate points; density in finer topologies.
 
